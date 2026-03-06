@@ -1,0 +1,52 @@
+body {
+  font-family: Arial;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+}
+
+.dashboard {
+  max-width: 800px;
+  margin: auto;
+}
+
+.job-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.job-form input,
+.job-form select {
+  padding: 8px;
+}
+
+.job-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+.job-list {
+  display: grid;
+  gap: 15px;
+}
+
+.job-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.job-card button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+}
